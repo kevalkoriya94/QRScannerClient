@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@+id/navigation_scan_barcode">
+
+    <fragment
+        android:id="@+id/navigation_scan_barcode"
+        android:name="com.rvsolution.qrcodegenerator.ui.fragment.ScanBarcodeFragment"
+        android:label="@string/title_home"
+        app:popUpToInclusive="true"
+        tools:layout="@layout/fragment_scan_barcode">
+        <action
+            app:popUpToInclusive="true"
+            android:id="@+id/action_navigation_scan_to_navigation_scan_result"
+            app:destination="@id/navigation_scan_result" />
+        <action
+            android:id="@+id/action_navigation_scan2_to_navigation_dashboard"
+            app:destination="@id/navigation_history" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_scan_result"
+        android:name="com.rvsolution.qrcodegenerator.ui.fragment.ScanResultFragment"
+        android:label="Hey"
+        tools:layout="@layout/fragment_scan_result" >
+<!--        <a/tion="@id/navigation_webview" />-->
+        <action
+            android:id="@+id/action_navigation_scan_result_to_navigation_rename"
+            app:destination="@+id/navigation_rename" />
+        <action
+            android:id="@+id/action_navigation_scan_result_to_navigation_generate_barcode"
+            app:destination="@+id/anavigation_generate_barcode" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_history"
+        android:name="com.rvsolution.qrcodegenerator.ui.fragment.HistoryFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_history">
+        <action
+            android:id="@+id/action_navigation_history_to_navigation_scan_result"
+            app:destination="@id/navigation_scan_result" />
+        <action
+            android:id="@+id/action_navigation_history_to_navigation_rename"
+            app:destination="@id/navigation_rename" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_barcode_generate_list"
+        android:name="com.rvsolution.qrcodegenerator.ui.fragment.BarcodeGenerateListFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_barcode_generate_list">
+        <action
+            android:id="@+id/action_navigation_barcode_generate_list_to_navigation_generate_barcode"
+            app:destination="@id/navigation_generate_barcode" />
+        <action
+            android:id="@+id/action_navigation_barcode_generate_list_to_navigation_history"
+            app:destination="@id/navigation_history" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/navigation_generate_barcode"
+        android:name="com.rvsolution.qrcodegenerator.ui.fragment.GenerateBarcodeFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_generate_barcode" >
+        <action
+            android:id="@+id/action_navigation_generate_barcode_to_navigation_scan_result"
+            app:destination="@id/navigation_scan_result" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_mygenerate_barcode"
+        android:name="com.rvsolution.qrcodegenerator.ui.fragment.MyQrFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_my_qr" >
+        <action
+            android:id="@+id/action_navigation_mygenerate_barcode_to_navigation_scan_result"
+            app:destination="@id/navigation_scan_result" />
+    </fragment>
+</navigation>

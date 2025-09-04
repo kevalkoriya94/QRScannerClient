@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.QrScanner" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryVariant">@color/blue</item>
+        <item name="colorOnPrimary">@color/blue</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/blueLite</item>
+        <item name="colorSecondaryVariant">@color/blueLite</item>
+        <item name="colorOnSecondary">@color/blueLite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="SeekBarTheme">
+        <item name="colorAccent">@color/whitebg</item>
+    </style>
+
+    <style name="HeaderTextViewStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Title</item>
+
+    </style>
+
+    <style name="HeaderTextViewBackStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/whitebg</item>
+        <item name="android:drawableTint">@color/whitebg</item>
+        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Medium</item>
+        <item name="android:padding">@dimen/padding4</item>
+        <item name="android:drawablePadding">@dimen/padding4</item>
+    </style>
+    <style name="editViewInputStyle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textColorHint">@color/grayDarkColor</item>
+        <item name="android:gravity">start|center</item>
+        <item name="android:paddingTop">@dimen/padding12</item>
+        <item name="android:paddingBottom">@dimen/padding12</item>
+        <item name="android:paddingRight">@dimen/padding12</item>
+        <item name="android:paddingLeft">@dimen/padding12</item>
+        <item name="android:background">@drawable/button_bg</item>
+    </style>
+
+    <style name="ButtonInputStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/whitebg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">@dimen/padding12</item>
+        <item name="android:paddingBottom">@dimen/padding12</item>
+        <item name="android:paddingRight">@dimen/padding12</item>
+        <item name="android:paddingLeft">@dimen/padding12</item>
+        <item name="android:background">@drawable/button_bg</item>
+        <item name="android:backgroundTint">@color/blue</item>
+        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Title</item>
+
+    </style>
+
+    <style name="clStyle" >
+        <item name="android:paddingLeft">@dimen/padding4</item>
+        <item name="android:paddingRight">@dimen/padding4</item>
+    </style>
+
+    <style name="ButtonTextViewStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:gravity">start|center</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:background">@drawable/button_bg</item>
+    </style>
+
+
+    <style name="ScrollStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="layout_behavior">@string/appbar_scrolling_view_behavior</item>
+        <item name="android:scrollIndicators">none</item>
+    </style>
+
+
+    <!--custom dialog-->
+    <style name="animation">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+
+    <style name="LightTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="bg_main">@color/bg_main_white</item>
+        <item name="bg_item">@color/whitebg</item>
+        <item name="title_text">@color/black</item>
+        <item name="gray_icon">@color/gray15</item>
+        <item name="icon">@color/gray150</item>
+        <item name="bg_gray_type">@color/bg_main_white</item>
+        <item name="bg_popup">@color/bg_main_white</item>
+        <item name="bg_check1">@color/bg_main_dark</item>
+        <item name="bg_check2">@color/gray15</item>
+    </style>
+
+    <style name="DarkTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="bg_main">@color/bg_main_dark</item>
+        <item name="bg_item">@color/bg_item_dark</item>
+        <item name="title_text">@color/whitebg</item>
+        <item name="gray_icon">@color/whitebg</item>
+        <item name="icon">@color/whitebg</item>
+        <item name="bg_popup">@color/bg_main_dark</item>
+        <item name="bg_check1">@color/whitebg</item>
+        <item name="bg_check2">@color/gray17</item>
+    </style>
+
+    <style name="NavigationItemNoRipple">
+        <item name="android:colorControlHighlight">@android:color/transparent</item>
+    </style>
+
+
+</resources>

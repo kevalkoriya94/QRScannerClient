@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="his_element_bg">#ffffffff</color>
+    <color name="subtitle_text">#7f7f7f</color>
+    <color name="bg_color">#fff4f4f4</color>
+
+    <color name="toolbar_menu_color">@color/black</color>
+
+    <color name="bg_main_dark">#232323</color>
+    <color name="bg_main_dark1">#323232</color>
+    <color name="bg_item_dark">#1B1B1B</color>
+    <color name="bg_main_white">#F4F4F4</color>
+    <color name="whitebg">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#7D7D7D</color>
+    <color name="gray4">#F8F8F8</color>
+    <color name="gray5">#CCCCCC</color>
+    <color name="gray6">#666666</color>
+    <color name="gray12">#E0E0E0</color>
+    <color name="gray15">#9C9FA6</color>
+    <color name="gray150">@color/subtitle_text</color>
+    <color name="gray17">#636466</color>
+    <color name="gray_transparent2">#487D7D7D</color>
+    <color name="blue">#506BF5</color>
+    <color name="blue2">#506BF5</color>
+    <color name="blueLite">#91A2FE</color>
+    <color name="blue5">#ff007afe</color>
+    <color name="red">#FB2A2D</color>
+    <color name="blueColor">#0079F8</color>
+    <color name="grayDarkColor">#B6B6B6</color>
+    <color name="grayDarkColorLightAlpha">#6DA2A2A2</color>
+    <color name="viewfinder_mask">#60000000</color>
+    <color name="viewfinder_laser">#0079F8</color>
+
+    <color name="button_check">#007aff</color>
+
+
+</resources>

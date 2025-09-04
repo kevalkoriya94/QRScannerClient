@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_clipboard"
+            android:icon="@drawable/clipboard_paste"
+            android:iconTint="@color/black"
+            android:title="Content from clipboard" />
+
+    </group>
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_website"
+            android:icon="@drawable/icon_weblink"
+            android:iconTint="@color/black"
+            android:title="Website" />
+    </group>
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_text"
+            android:icon="@drawable/icon_plaintext"
+            android:iconTint="@color/black"
+            android:title="Text" />
+    </group>
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_wifi"
+            android:icon="@drawable/icon_connect"
+            android:iconTint="@color/black"
+            android:title="Wifi" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_event"
+            android:icon="@drawable/after_calendar"
+            android:iconTint="@color/black"
+            android:title="Event" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_contact"
+            android:icon="@drawable/icon_contact"
+            android:iconTint="@color/black"
+            android:title="Contact" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_sms"
+            android:icon="@drawable/icon_sms"
+            android:iconTint="@color/black"
+            android:title="SMS" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_phone"
+            android:icon="@drawable/icon_phone"
+            android:iconTint="@color/black"
+            android:title="Phone" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_email"
+            android:icon="@drawable/icon_email"
+            android:iconTint="@color/black"
+            android:title="Email" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_code128"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="Code128" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_code39"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="Code39" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_code93"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="Code93" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_EAN13"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="EAN13" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_EAN8"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="EAN8" />
+    </group>
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_PDF417"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="PDF417" />
+    </group>
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_ITF14"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="ITF14" />
+    </group>
+    <group android:checkableBehavior="all">
+
+        <item
+            android:id="@+id/nav_Aztec"
+            android:icon="@drawable/icon_barcode"
+            android:iconTint="@color/black"
+            android:title="Aztec" />
+    </group>
+</menu>

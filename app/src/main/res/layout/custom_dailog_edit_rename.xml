@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="?attr/bg_main"
+    android:layout_height="wrap_content"
+    android:padding="25dp">
+
+    <RelativeLayout
+        android:id="@+id/const_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/border"
+        android:padding="0dp">
+
+        <EditText
+            android:id="@+id/edit_rename_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:hint="My QR"
+            android:textColor="?attr/title_text"
+            android:padding="15dp"
+            android:singleLine="true"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/const_name"
+        android:layout_alignParentEnd="true"
+        android:paddingTop="30dp"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:id="@+id/dialog_nag_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingEnd="20dp"
+            android:text="CANCEL"
+            android:textColor="@color/blue"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/dialog_pos_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OK"
+            android:textColor="@color/blue"
+            android:textSize="18sp" />
+
+
+    </LinearLayout>
+
+</RelativeLayout>

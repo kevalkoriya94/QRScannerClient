@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <item
+        android:id="@+id/item_delete_fav"
+        android:icon="@drawable/clearhistory"
+        android:iconTint="@color/black"
+        app:showAsAction="always"
+        tools:ignore="MenuTitle" />
+    <item
+        android:id="@+id/menuItem_upload_fav"
+        android:icon="@drawable/export_txt"
+        android:iconTint="@color/black"
+        android:titleCondensed="@string/_setiings"
+        app:showAsAction="always"
+        tools:ignore="MenuTitle">
+        <menu>
+            <item
+                android:icon="@drawable/d_share"
+                android:iconTint="@color/black"
+                app:showAsAction="always" />
+            <item
+                android:icon="@drawable/after_save"
+                android:iconTint="@color/black"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+
+    <item
+        android:icon="@drawable/export_csv"
+        android:iconTint="@color/black"
+        app:showAsAction="always"
+        tools:ignore="MenuTitle">
+        <menu>
+            <item
+                android:icon="@drawable/d_share"
+                android:iconTint="@color/black"
+                app:showAsAction="always"
+                tools:ignore="MenuTitle" />
+            <item
+                android:icon="@drawable/after_save"
+                android:iconTint="@color/black"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+
+    <item
+        android:icon="@drawable/d_favorites_add"
+        android:iconTint="@color/black"
+        app:showAsAction="always"
+        tools:ignore="MenuTitle" />
+    <item
+        android:icon="@drawable/d_share"
+        android:iconTint="@color/black"
+        app:showAsAction="always"
+        tools:ignore="MenuTitle" />
+    <item
+        android:icon="@drawable/rename"
+        android:iconTint="@color/black"
+        app:showAsAction="always"
+        tools:ignore="MenuTitle" />
+</menu>

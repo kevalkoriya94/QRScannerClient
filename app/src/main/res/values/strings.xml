@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">QR &amp; Doc Scanner</string>
+
+    <!--Shortcuts-->
+
+    <!--Intent filters-->
+
+    <!--Error dialog-->
+
+    <!--Delete dialog-->
+
+    <!--Confirm barcode dialog-->
+
+    <!--Edit barcode name dialog-->
+
+    <!--Bottom tabs activity-->
+
+    <!--Scan barcode from camera fragment-->
+
+    <!--Scan barcode from file activity-->
+
+    <!--Create barcode fragment-->
+
+    <!--Create QR code list activity-->
+
+    <!--Create barcode list activity-->
+
+    <!--Create barcode activity-->
+
+    <!--Base create barcode fragment -->
+
+    <!--Create QR code URL fragment-->
+
+    <!--Create QR code bookmark fragment-->
+
+    <!--Create QR code Wi-fi fragment-->
+
+    <!--Create QR code email fragment-->
+
+    <!--Create QR code SMS fragment-->
+
+    <!--Create QR code MMS fragment-->
+
+    <!--Create QR code cryptocurrency fragment-->
+
+    <!--Create QR code location fragment-->
+
+    <!--Create QR code OTP fragment-->
+
+    <!--Create QR code event-->
+
+    <!--Create QR code contact-->
+
+    <!--Create barcode-->
+
+    <!--Barcode history fragment-->
+
+    <!--Export history activity-->
+    <string name="add_event">Add Event</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="search">Search</string>
+    <string name="search_buy">Search And Buy</string>
+    <string name="copy">Copy</string>
+    <string name="copy_toast">Content has been copied</string>
+    <string name="send_email">Send Email</string>
+    <string name="call">Call</string>
+    <string name="send_sms">Send SMS</string>
+    <string name="connect_network">Connet to network</string>
+    <string name="open_link">Open Link</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="update_edit">Update</string>
+    <string name="emptyTextField">Please fill the textfield.</string>
+    <string name="emptyEnterText">Please enter text.</string>
+    <string name="emptyEnterTextEmail">Please enter email.</string>
+    <!--Settings fragment-->
+
+    <!--Choose theme activity-->
+
+    <!--Choose camera activity-->
+
+    <!--Select supported formats activity-->
+
+    <!--Choose search engine activity-->
+
+    <!--All permissions activity-->
+
+    <!--Barcode activity-->
+
+    <!--Barcode image activity-->
+
+    <!--OTP barcode activity-->
+
+    <!--Save barcode as text activity-->
+
+    <!--Save barcode as image activity-->
+
+    <!--Barcode schemas-->
+
+    <!--Barcode formats-->
+    <!-- Strings used for fragments for navigation -->
+    <integer name="viewfinder_border_width">4</integer>
+    <integer name="viewfinder_border_length">60</integer>
+    <string name="_setiings">Setting</string>
+    <string name="system_default">System default</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+
+</resources>

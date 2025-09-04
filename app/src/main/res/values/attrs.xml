@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <attr name="text" format="string" />
+    <attr name="hint" format="string" />
+    <attr name="isArrowVisible" format="boolean" />
+    <attr name="isDelimiterVisible" format="boolean" />
+    <attr name="icon" format="reference" />
+    <attr name="iconBackground" format="color" />
+
+    <declare-styleable name="ResultPointsView">
+        <attr name="resultPointColor" format="color" />
+        <attr name="resultPointSize" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="SwipeRevealLayout">
+        <attr name="dragEdge">
+            <flag name="left" value="1" />
+            <flag name="right" value="2" />
+            <flag name="top" value="4" />
+            <flag name="bottom" value="8" />
+        </attr>
+
+        <attr name="mode">
+            <enum name="normal" value="0" />
+            <enum name="same_level"   value="1" />
+        </attr>
+
+        <attr name="flingVelocity" format="integer" />
+
+        <attr name="minDistRequestDisallowParent" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="IconButton">
+        <attr name="icon" />
+        <attr name="iconBackground" />
+        <attr name="text" />
+    </declare-styleable>
+
+    <declare-styleable name="IconButtonWithDelimiter">
+        <attr name="icon" />
+        <attr name="iconBackground" />
+        <attr name="text" />
+        <attr name="isDelimiterVisible" />
+        <attr name="isArrowVisible" />
+    </declare-styleable>
+
+    <declare-styleable name="SettingsButton">
+        <attr name="text" />
+        <attr name="hint" />
+        <attr name="isSwitchVisible" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="SettingsRadioButton">
+        <attr name="text" />
+        <attr name="isDelimiterVisible" />
+    </declare-styleable>
+
+    <declare-styleable name="DateTimePickerButton">
+        <attr name="hint" />
+    </declare-styleable>
+
+    <attr name="bg_main" format="reference"/>
+    <attr name="bg_item" format="reference"/>
+    <attr name="title_text" format="reference"/>
+    <attr name="gray_icon" format="reference"/>
+    <attr name="bg_gray_type" format="reference" />
+    <attr name="bg_popup" format="reference" />
+    <attr name="bg_check1" format="reference" />
+    <attr name="bg_check2" format="reference" />
+
+
+</resources>

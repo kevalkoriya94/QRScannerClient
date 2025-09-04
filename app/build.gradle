@@ -1,0 +1,90 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+}
+apply plugin: 'com.google.gms.google-services'
+apply plugin: 'com.google.firebase.crashlytics'
+
+android {
+    namespace 'com.rvsolution.qrcodegenerator'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.rvsolution.qrcodegenerator"
+        minSdk 21
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_19
+        targetCompatibility JavaVersion.VERSION_19
+    }
+    buildFeatures {
+        viewBinding true
+        dataBinding true
+        buildConfig true
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.8.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.navigation:navigation-runtime:2.5.3'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+
+    //TODO Permission
+    implementation 'pub.devrel:easypermissions:3.0.0'
+
+    //todo Mlkit
+    implementation 'com.google.mlkit:barcode-scanning:17.0.2'
+
+    //todo Camera
+    implementation 'androidx.camera:camera-core:1.0.1'
+    implementation 'androidx.camera:camera-camera2:1.0.1'
+    implementation 'androidx.camera:camera-lifecycle:1.0.1'
+    implementation 'androidx.camera:camera-view:1.0.0-alpha27'
+    implementation 'com.google.zxing:core:3.4.0'
+
+    //todo Room
+    implementation "androidx.room:room-runtime:2.4.2"
+    annotationProcessor "androidx.room:room-compiler:2.4.2"
+
+    //todo animation
+    implementation 'com.airbnb.android:lottie:5.2.0'
+
+    implementation 'androidx.navigation:navigation-fragment:2.4.2'
+
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:1.1.5'
+
+    //todo Powermenu
+    implementation 'com.github.li-xiaojun:XPopup:2.9.19'
+
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
+    implementation 'androidx.work:work-runtime-ktx:2.7.1'
+
+    implementation 'com.opencsv:opencsv:5.5.2'
+    implementation 'com.shehabic.droppy:Droppy:0.6.0@aar'
+
+    implementation 'androidx.navigation:navigation-fragment:2.2.0'
+    implementation 'androidx.navigation:navigation-ui:2.2.0'
+
+    implementation 'it.xabaras.android:recyclerview-swipedecorator:1.4'
+
+    implementation 'com.guolindev.permissionx:permissionx:1.7.1'
+}

@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/bg_main">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clTop"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvBack"
+            style="@style/HeaderTextViewBackStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:drawableLeft="@drawable/ic_back"
+            android:drawablePadding="-1dp"
+            android:gravity="center"
+            android:text="History"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/HeaderTextViewStyle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:scrollbarStyle="insideInset"
+            android:text="Website"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvEditRename"
+            style="@style/HeaderTextViewBackStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginRight="@dimen/margin16"
+            android:background="@android:color/transparent"
+            android:gravity="center"
+            android:text="Rename"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/grayDarkColor"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/clTop">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <!--                    <com.google.android.gms.ads.AdView-->
+                    <!--                        ads:layout_constraintTop_toTopOf="parent"-->
+                    <!--                        ads:layout_constraintEnd_toEndOf="parent"-->
+                    <!--                        ads:layout_constraintStart_toStartOf="parent"-->
+                    <!--                        xmlns:ads="http://schemas.android.com/apk/res-auto"-->
+                    <!--                        android:id="@+id/adView"-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_centerHorizontal="true"-->
+                    <!--                        android:layout_alignParentBottom="true"-->
+                    <!--                        ads:adSize="MEDIUM_RECTANGLE"-->
+                    <!--                        ads:layout_constraintBottom_toBottomOf="parent"-->
+                    <!--                        ads:adUnitId="@string/banner_id_history">-->
+
+                    <!--                    </com.google.android.gms.ads.AdView>-->
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+                <!--                    android:layout_height="120dp"-->
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="16dp"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:id="@+id/ivBarCode"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding16"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/bg_main"
+                        android:padding="5dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/codeqr"
+                        app:layout_constraintBottom_toBottomOf="@+id/llOptionCode"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toLeftOf="@+id/llOptionCode"
+                        app:layout_constraintTop_toTopOf="@+id/llOptionCode" />
+
+                    <LinearLayout
+                        android:id="@+id/llOptionCode"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintWidth_percent="0.65">
+
+                        <TextView
+
+                            style="@style/ButtonTextViewStyle"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginHorizontal="16dp"
+                            android:layout_marginBottom="8dp"
+                            android:layout_weight="1"
+                            android:drawableLeft="@drawable/ic_decorate"
+                            android:padding="@dimen/padding8"
+                            android:text="Decorate"
+                            android:textColor="?attr/title_text" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:orientation="horizontal"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintWidth_percent="0.65">
+
+                            <TextView
+                                android:id="@+id/tvShare"
+                                style="@style/ButtonTextViewStyle"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginHorizontal="16dp"
+                                android:layout_weight="1"
+                                android:drawableLeft="@drawable/ic_share"
+                                android:padding="@dimen/padding8"
+                                android:text="Share" />
+
+                            <TextView
+                                android:id="@+id/tvSave"
+                                style="@style/ButtonTextViewStyle"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginHorizontal="16dp"
+                                android:layout_weight="1"
+                                android:drawableLeft="@drawable/ic_download"
+                                android:padding="@dimen/padding8"
+                                android:text="Save" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintBottom_toBottomOf="@+id/ivBarCode"
+                    app:layout_constraintLeft_toRightOf="@+id/ivBarCode"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/ivBarCode">
+
+
+                    <!--                    <LinearLayout-->
+                    <!--                        android:id="@+id/llWifi"-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_marginHorizontal="8dp"-->
+                    <!--                        android:layout_weight="1"-->
+                    <!--                        android:orientation="horizontal"-->
+                    <!--                        app:layout_constraintTop_toTopOf="parent">-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/tvCopy"-->
+                    <!--                            style="@style/ButtonTextViewStyle"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="match_parent"-->
+                    <!--                            android:layout_marginHorizontal="8dp"-->
+                    <!--                            android:layout_weight="1"-->
+                    <!--                            android:backgroundTint="@color/blueColor"-->
+                    <!--                            android:gravity="center"-->
+                    <!--                            android:padding="@dimen/padding16"-->
+                    <!--                            android:text="Copy"-->
+                    <!--                            android:textColor="@color/white" />-->
+
+                    <!--                    </LinearLayout>-->
+
+
+                    <LinearLayout
+                        android:id="@+id/llWebsite"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="8dp"
+                        android:layout_weight="1"
+                        android:orientation="horizontal"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:id="@+id/tvCopy"
+                            style="@style/ButtonTextViewStyle"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginHorizontal="8dp"
+                            android:layout_weight="1"
+                            android:backgroundTint="@color/blueColor"
+                            android:gravity="center"
+                            android:padding="@dimen/padding16"
+                            android:text="Copy"
+                            android:textColor="@color/selector_color_btn_white_gray" />
+
+                        <TextView
+                            android:id="@+id/tvSearch"
+                            style="@style/ButtonTextViewStyle"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginHorizontal="8dp"
+                            android:layout_weight="1"
+                            android:backgroundTint="@color/blueColor"
+                            android:gravity="center"
+                            android:padding="@dimen/padding16"
+                            android:text="Search"
+                            android:textColor="@color/selector_color_btn_white_gray" />
+
+                    </LinearLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <LinearLayout
+                        android:id="@+id/llQrcode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/button_bg"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <ImageButton
+                                android:id="@+id/ivIconType"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/ivIconType"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/button_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="@color/grayDarkColor"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageButton
+                                android:id="@+id/ivIconType2"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode2"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/ivIconType2"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon2"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon2"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="@color/color_selector_blue_gray" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/button_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="@color/grayDarkColor"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageButton
+                                android:id="@+id/ivIconType3"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode3"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/ivIconType3"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon3"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon3"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="@color/color_selector_blue_gray" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/button_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="@color/grayDarkColor"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageButton
+                                android:id="@+id/ivIconType4"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode4"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/ivIconType4"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon4"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon4"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="@color/color_selector_blue_gray" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay5"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/button_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="@color/grayDarkColor"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageButton
+                                android:id="@+id/ivIconType5"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode5"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/ivIconType5"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon5"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon5"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="@color/color_selector_blue_gray" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay6"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/button_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="@color/grayDarkColor"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <ImageButton
+                                android:id="@+id/ivIconType6"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode6"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/ivIconType6"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon6"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon6"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="@color/color_selector_blue_gray" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/llBarcode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/button_bg"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clDisplay0"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <ImageButton
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_text"
+                                android:visibility="gone"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="?attr/title_text" />
+
+                            <TextView
+                                android:id="@+id/tvIconName0"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:textColor="?attr/title_text"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1" />
+
+                            <TextView
+                                android:id="@+id/tvResultCode0"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:text=""
+                                android:textColor="@color/black"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toRightOf="@+id/tvIconName0"
+                                app:layout_constraintRight_toLeftOf="@+id/ivCopyIcon0"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <ImageButton
+                                android:id="@+id/ivCopyIcon0"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/marginInnerItem"
+                                android:adjustViewBounds="true"
+                                android:background="@android:color/transparent"
+                                android:padding="@dimen/paddingInnerItem"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/ic_copy"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintWidth_percent="0.1"
+                                app:tint="@color/color_selector_blue_gray" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </LinearLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginVertical="8dp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:id="@+id/tvAddNote"
+                        style="@style/ButtonTextViewStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:drawableRight="@drawable/ic_edit"
+                        android:padding="8dp"
+                        android:text="Add Note"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/clNotes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/button_bg"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="16dp"
+                        android:text="Add Note"
+                        android:textColor="@color/grayDarkColor"
+                        android:textSize="14sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <FrameLayout
+        android:id="@+id/fmResult"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

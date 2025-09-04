@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/clHeader"
+    android:layout_width="match_parent"
+    android:layout_height="?actionBarSize"
+    android:background="@color/blue"
+    android:clickable="true"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <ImageView
+        android:id="@+id/img_back"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerVertical="true"
+        android:contentDescription="@null"
+        android:padding="12dp"
+        android:src="@drawable/ic_back"
+        app:tint="@color/whitebg" />
+
+    <TextView
+        android:id="@+id/txt_heder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/app_name"
+        android:textColor="@color/whitebg"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/img_done"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:padding="10dp"
+        android:src="@drawable/done"
+        android:visibility="gone"
+        app:tint="@color/whitebg" />
+
+    <ImageView
+        android:id="@+id/img_contact"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@+id/img_done"
+        android:padding="10dp"
+        android:src="@drawable/contact"
+        android:visibility="gone"
+        app:layout_constraintDimensionRatio="1:1"
+        app:tint="@color/whitebg" />
+
+    <ImageButton
+        android:id="@+id/ivSortHistory"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/marginInnerItem"
+        android:adjustViewBounds="true"
+        android:background="@android:color/transparent"
+        android:padding="@dimen/padding12"
+        android:scaleType="fitCenter"
+        android:src="@drawable/filter_list"
+        android:visibility="gone"
+        app:tint="@color/whitebg" />
+</RelativeLayout>
