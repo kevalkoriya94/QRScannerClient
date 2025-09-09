@@ -6,7 +6,8 @@
     android:layout_height="match_parent"
     android:background="?attr/bg_main"
     android:clickable="true"
-    android:focusable="true">
+    android:focusable="true"
+    tools:ignore="Overdraw">
 
     <RelativeLayout
         android:id="@+id/rvHeader"
@@ -25,7 +26,8 @@
             android:layout_marginStart="15dp"
             android:src="@drawable/ic_arrow_back"
             android:tint="@color/whitebg"
-            android:visibility="gone" />
+            android:visibility="gone"
+            tools:ignore="ContentDescription,UseAppTint" />
 
         <ImageView
             android:id="@+id/ivSortH"
@@ -40,7 +42,8 @@
             android:focusable="true"
             android:scaleType="fitCenter"
             android:src="@drawable/filter_list"
-            app:tint="@color/whitebg" />
+            app:tint="@color/whitebg"
+            tools:ignore="ContentDescription" />
 
         <ImageButton
             android:id="@+id/ivmore"
@@ -54,7 +57,8 @@
             android:padding="@dimen/padding8"
             android:scaleType="fitCenter"
             android:src="@drawable/more_vert"
-            app:tint="@color/whitebg" />
+            app:tint="@color/whitebg"
+            tools:ignore="ContentDescription" />
 
         <ImageButton
             android:id="@+id/ivdelte"
@@ -70,17 +74,19 @@
             android:scaleType="fitCenter"
             android:src="@drawable/ic_delete"
             android:visibility="gone"
-            app:tint="@color/whitebg" />
+            app:tint="@color/whitebg"
+            tools:ignore="ContentDescription" />
 
         <TextView
             android:id="@+id/tvTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_centerInParent="true"
-            android:text="History"
+            android:text="@string/history"
             android:textColor="@color/whitebg"
             android:textSize="18sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"
+            tools:ignore="HardcodedText" />
     </RelativeLayout>
 
     <androidx.drawerlayout.widget.DrawerLayout
@@ -114,17 +120,16 @@
                 android:visibility="gone"
                 app:layout_constraintLeft_toLeftOf="parent"
                 app:layout_constraintRight_toRightOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cons_top_fav">
+                app:layout_constraintTop_toBottomOf="@+id/cons_top_fav"
+                tools:ignore="KeyboardInaccessibleWidget">
 
                 <LinearLayout
                     android:id="@+id/clLayout"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="10dp"
-                    android:layout_marginLeft="10dp"
                     android:layout_marginTop="9dp"
                     android:layout_marginEnd="6dp"
-                    android:layout_marginRight="6dp"
                     android:layout_marginBottom="8dp"
                     android:background="@android:color/transparent"
                     android:focusable="false"
@@ -141,10 +146,11 @@
                         android:focusableInTouchMode="false"
                         android:fontFamily="sans-serif-light"
                         android:singleLine="true"
-                        android:text="Empty"
+                        android:text="@string/empty"
                         android:textColor="?attr/title_text"
                         android:textSize="@dimen/form_text_title"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText" />
 
                     <TextView
                         android:id="@+id/tvDate"
@@ -158,7 +164,8 @@
                         android:maxLines="3"
                         android:text="No history yet"
                         android:textColor="?attr/gray_icon"
-                        android:textSize="@dimen/form_text_subtitle" />
+                        android:textSize="@dimen/form_text_subtitle"
+                        tools:ignore="HardcodedText" />
                 </LinearLayout>
 
                 <View

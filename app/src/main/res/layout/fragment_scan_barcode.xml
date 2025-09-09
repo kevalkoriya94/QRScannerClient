@@ -1,36 +1,266 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
-    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
-        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="0dp" android:keepScreenOn="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
-            <androidx.camera.view.PreviewView android:id="@+id/preview_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
-                <com.rvsolution.qrcodegenerator.utils.GraphicOverlay android:id="@+id/graphic_overlay" android:layout_width="0dp" android:layout_height="0dp"/>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:keepScreenOn="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.camera.view.PreviewView
+                android:id="@+id/preview_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.myQRApp.utils.GraphicOverlay
+                    android:id="@+id/graphicOverlay"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp" />
             </androidx.camera.view.PreviewView>
-            <LinearLayout android:id="@+id/lai_main" android:layout_width="0dp" android:layout_height="0dp" android:layout_margin="50dp" android:background="@drawable/ic_viewfinder" android:orientation="horizontal" app:layout_constraintBottom_toBottomOf="@+id/preview_view" app:layout_constraintDimensionRatio="1:1" app:layout_constraintLeft_toLeftOf="@+id/preview_view" app:layout_constraintRight_toRightOf="@+id/preview_view" app:layout_constraintTop_toTopOf="@+id/preview_view">
-                <View android:id="@+id/scannerBar" android:layout_width="match_parent" android:layout_height="1dp" android:layout_gravity="center" android:layout_margin="4dp" android:background="@color/red"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_margin="50dp"
+                android:background="@drawable/ic_viewfinder"
+                android:orientation="horizontal"
+                app:layout_constraintBottom_toBottomOf="@+id/preview_view"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintLeft_toLeftOf="@+id/preview_view"
+                app:layout_constraintRight_toRightOf="@+id/preview_view"
+                app:layout_constraintTop_toTopOf="@+id/preview_view">
+
+                <View
+                    android:id="@+id/scannerBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_gravity="center"
+                    android:layout_margin="4dp"
+                    android:background="@color/red" />
             </LinearLayout>
         </androidx.constraintlayout.widget.ConstraintLayout>
-        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="0dp" android:layout_gravity="center_horizontal" android:layout_margin="5dp" android:padding="1dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.06" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
-            <ImageView android:id="@+id/tvHome1" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginStart="15dp" android:adjustViewBounds="true" android:paddingHorizontal="12dp" android:src="@drawable/ic_image_white" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"/>
-            <ImageView android:id="@+id/tvTorch" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginStart="15dp" android:paddingHorizontal="12dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toEndOf="@id/tvHome1" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/flash_off" app:tint="@color/whitebg"/>
-            <ImageView android:id="@+id/iv_camera" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginStart="15dp" android:paddingHorizontal="12dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toEndOf="@id/tvTorch" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/flip_camera" app:tint="@color/whitebg"/>
-            <ImageView android:id="@+id/iv_batch" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginStart="15dp" android:paddingHorizontal="12dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toEndOf="@id/iv_camera" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/batch_scan" app:tint="@color/whitebg"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_margin="5dp"
+            android:padding="1dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.06"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/tvHome1"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="15dp"
+                android:adjustViewBounds="true"
+                android:paddingHorizontal="12dp"
+                android:src="@drawable/ic_image_white"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/tvTorch"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="15dp"
+                android:paddingHorizontal="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintStart_toEndOf="@id/tvHome1"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/flash_off"
+                app:tint="@color/whitebg"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/iv_camera"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="15dp"
+                android:paddingHorizontal="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintStart_toEndOf="@id/tvTorch"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/flip_camera"
+                app:tint="@color/whitebg"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/ivBatch"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="15dp"
+                android:paddingHorizontal="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintStart_toEndOf="@id/iv_camera"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/batch_scan"
+                app:tint="@color/whitebg"
+                tools:ignore="ContentDescription" />
         </androidx.constraintlayout.widget.ConstraintLayout>
-        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/clBottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:layout_marginBottom="15dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintBottom_toTopOf="@+id/const_url">
-            <ImageView android:id="@+id/ibMinus" android:layout_width="@dimen/button_zoom_size" android:layout_height="@dimen/button_zoom_size" android:layout_marginStart="@dimen/default_margin" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/outline_zoom_out_24"/>
-            <SeekBar android:id="@+id/seekBarZoom" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/default_margin_small" android:theme="@style/SeekBarTheme" app:layout_constraintBottom_toBottomOf="@id/ibMinus" app:layout_constraintEnd_toStartOf="@id/ibPlus" app:layout_constraintStart_toEndOf="@id/ibMinus" app:layout_constraintTop_toTopOf="@id/ibMinus"/>
-            <ImageView android:id="@+id/ibPlus" android:layout_width="@dimen/button_zoom_size" android:layout_height="@dimen/button_zoom_size" android:layout_marginEnd="@dimen/default_margin" app:layout_constraintBottom_toBottomOf="@id/ibMinus" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/ibMinus" app:srcCompat="@drawable/outline_zoom_in_24"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clBottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="15dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintBottom_toTopOf="@+id/const_url">
+
+            <ImageView
+                android:id="@+id/ibMinus"
+                android:layout_width="@dimen/button_zoom_size"
+                android:layout_height="@dimen/button_zoom_size"
+                android:layout_marginStart="@dimen/default_margin"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/outline_zoom_out_24"
+                tools:ignore="ContentDescription" />
+
+            <SeekBar
+                android:id="@+id/seekBarZoom"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_margin_small"
+                android:theme="@style/SeekBarTheme"
+                app:layout_constraintBottom_toBottomOf="@id/ibMinus"
+                app:layout_constraintEnd_toStartOf="@id/ibPlus"
+                app:layout_constraintStart_toEndOf="@id/ibMinus"
+                app:layout_constraintTop_toTopOf="@id/ibMinus" />
+
+            <ImageView
+                android:id="@+id/ibPlus"
+                android:layout_width="@dimen/button_zoom_size"
+                android:layout_height="@dimen/button_zoom_size"
+                android:layout_marginEnd="@dimen/default_margin"
+                app:layout_constraintBottom_toBottomOf="@id/ibMinus"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ibMinus"
+                app:srcCompat="@drawable/outline_zoom_in_24"
+                tools:ignore="ContentDescription" />
         </androidx.constraintlayout.widget.ConstraintLayout>
-        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/const_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/bg_main" android:paddingTop="8dp" android:paddingEnd="8dp" android:paddingStart="8dp" android:paddingBottom="8dp" android:visibility="invisible" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
-            <ImageView android:id="@+id/iv_scan_icon" android:layout_width="35dp" android:layout_height="35dp" android:src="@drawable/icon_weblink" android:padding="5dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="?attr/title_text"/>
-            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="10dp" android:gravity="center_vertical" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@+id/constraintLayout2" app:layout_constraintStart_toEndOf="@+id/iv_scan_icon" app:layout_constraintTop_toTopOf="parent">
-                <TextView android:id="@+id/txt_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="URL" android:textColor="?attr/title_text" android:textSize="17sp" android:textStyle="bold"/>
-                <TextView android:id="@+id/txt_scan_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:text="@string/app_name" android:textColor="?attr/title_text" android:textSize="15sp"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/const_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/bg_main"
+            android:paddingStart="8dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="8dp"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@+id/iv_scan_icon"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:padding="5dp"
+                android:src="@drawable/icon_weblink"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="?attr/title_text"
+                tools:ignore="ContentDescription" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/constraintLayout2"
+                app:layout_constraintStart_toEndOf="@+id/iv_scan_icon"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/txtTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/URL"
+                    android:textColor="?attr/title_text"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText" />
+
+                <TextView
+                    android:id="@+id/txtScanResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:text="@string/app_name"
+                    android:textColor="?attr/title_text"
+                    android:textSize="15sp" />
             </LinearLayout>
-            <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/constraintLayout2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
-                <ImageView android:id="@+id/ibMultiScanResult" android:layout_width="50dp" android:layout_height="50dp" android:adjustViewBounds="true" android:padding="5dp" android:src="@drawable/ic_next" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/blue"/>
-                <TextView android:id="@+id/tvMultiScanCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="0" android:textColor="@color/red" android:textSize="20sp" android:textStyle="bold" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@+id/ibMultiScanResult" app:layout_constraintTop_toTopOf="parent"/>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constraintLayout2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/ibMultiScanResult"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:adjustViewBounds="true"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_next"
+                    app:layout_constraintDimensionRatio="1:1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:tint="@color/blue"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/tvMultiScanCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="@color/red"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/ibMultiScanResult"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="HardcodedText" />
             </androidx.constraintlayout.widget.ConstraintLayout>
         </androidx.constraintlayout.widget.ConstraintLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>
-    <FrameLayout android:id="@+id/fmResult" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@+id/clBottom" app:layout_constraintTop_toTopOf="parent"> </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/fmResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/clBottom"
+        app:layout_constraintTop_toTopOf="parent" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

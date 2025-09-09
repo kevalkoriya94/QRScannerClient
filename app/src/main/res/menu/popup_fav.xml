@@ -7,23 +7,25 @@
         android:icon="@drawable/clearhistory"
         android:iconTint="@color/black"
         app:showAsAction="always"
-        tools:ignore="MenuTitle" />
+        tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute" />
     <item
         android:id="@+id/menuItem_upload_fav"
         android:icon="@drawable/export_txt"
         android:iconTint="@color/black"
-        android:titleCondensed="@string/_setiings"
+        android:titleCondensed="@string/settings"
         app:showAsAction="always"
-        tools:ignore="MenuTitle">
+        tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute">
         <menu>
             <item
                 android:icon="@drawable/d_share"
                 android:iconTint="@color/black"
-                app:showAsAction="always" />
+                app:showAsAction="always"
+                tools:ignore="AlwaysShowAction,UnusedAttribute" />
             <item
                 android:icon="@drawable/after_save"
                 android:iconTint="@color/black"
-                app:showAsAction="always" />
+                app:showAsAction="always"
+                tools:ignore="AlwaysShowAction,UnusedAttribute" />
         </menu>
     </item>
 
@@ -31,33 +33,34 @@
         android:icon="@drawable/export_csv"
         android:iconTint="@color/black"
         app:showAsAction="always"
-        tools:ignore="MenuTitle">
+        tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute">
         <menu>
             <item
                 android:icon="@drawable/d_share"
                 android:iconTint="@color/black"
                 app:showAsAction="always"
-                tools:ignore="MenuTitle" />
+                tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute" />
             <item
                 android:icon="@drawable/after_save"
                 android:iconTint="@color/black"
-                app:showAsAction="always" />
+                app:showAsAction="always"
+                tools:ignore="AlwaysShowAction,UnusedAttribute" />
         </menu>
     </item>
 
-    <item
-        android:icon="@drawable/d_favorites_add"
-        android:iconTint="@color/black"
-        app:showAsAction="always"
-        tools:ignore="MenuTitle" />
+<!--    <item-->
+<!--        android:icon="@drawable/d_favorites_add"-->
+<!--        android:iconTint="@color/black"-->
+<!--        app:showAsAction="always"-->
+<!--        tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute" />-->
     <item
         android:icon="@drawable/d_share"
         android:iconTint="@color/black"
         app:showAsAction="always"
-        tools:ignore="MenuTitle" />
+        tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute" />
     <item
         android:icon="@drawable/rename"
         android:iconTint="@color/black"
         app:showAsAction="always"
-        tools:ignore="MenuTitle" />
+        tools:ignore="AlwaysShowAction,MenuTitle,UnusedAttribute" />
 </menu>

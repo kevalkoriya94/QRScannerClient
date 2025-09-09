@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <group android:checkableBehavior="all">
         <item
             android:id="@+id/nav_clipboard"
             android:icon="@drawable/clipboard_paste"
             android:iconTint="@color/black"
-            android:title="Content from clipboard" />
+            android:title="@string/fromClipboard"
+            tools:ignore="HardcodedText,UnusedAttribute" />
 
     </group>
     <group android:checkableBehavior="all">
@@ -13,21 +15,24 @@
             android:id="@+id/nav_website"
             android:icon="@drawable/icon_weblink"
             android:iconTint="@color/black"
-            android:title="Website" />
+            android:title="@string/website"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
         <item
             android:id="@+id/nav_text"
             android:icon="@drawable/icon_plaintext"
             android:iconTint="@color/black"
-            android:title="Text" />
+            android:title="@string/text"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
         <item
             android:id="@+id/nav_wifi"
             android:icon="@drawable/icon_connect"
             android:iconTint="@color/black"
-            android:title="Wifi" />
+            android:title="@string/wifi"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -35,7 +40,8 @@
             android:id="@+id/nav_event"
             android:icon="@drawable/after_calendar"
             android:iconTint="@color/black"
-            android:title="Event" />
+            android:title="@string/event"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -43,7 +49,8 @@
             android:id="@+id/nav_contact"
             android:icon="@drawable/icon_contact"
             android:iconTint="@color/black"
-            android:title="Contact" />
+            android:title="@string/Contact"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -51,7 +58,8 @@
             android:id="@+id/nav_sms"
             android:icon="@drawable/icon_sms"
             android:iconTint="@color/black"
-            android:title="SMS" />
+            android:title="@string/SMS"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -59,7 +67,8 @@
             android:id="@+id/nav_phone"
             android:icon="@drawable/icon_phone"
             android:iconTint="@color/black"
-            android:title="Phone" />
+            android:title="@string/Phone"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -67,7 +76,8 @@
             android:id="@+id/nav_email"
             android:icon="@drawable/icon_email"
             android:iconTint="@color/black"
-            android:title="Email" />
+            android:title="@string/Email"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -75,7 +85,8 @@
             android:id="@+id/nav_code128"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="Code128" />
+            android:title="@string/code_CODE128"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -83,7 +94,8 @@
             android:id="@+id/nav_code39"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="Code39" />
+            android:title="@string/code_CODE39"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -91,7 +103,8 @@
             android:id="@+id/nav_code93"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="Code93" />
+            android:title="@string/code_CODE93"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -99,7 +112,8 @@
             android:id="@+id/nav_EAN13"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="EAN13" />
+            android:title="@string/code_EAN13"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -107,21 +121,24 @@
             android:id="@+id/nav_EAN8"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="EAN8" />
+            android:title="@string/code_EAN8"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
         <item
             android:id="@+id/nav_PDF417"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="PDF417" />
+            android:title="@string/code_PDF417"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
         <item
             android:id="@+id/nav_ITF14"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="ITF14" />
+            android:title="@string/code_ITF14"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
     <group android:checkableBehavior="all">
 
@@ -129,6 +146,7 @@
             android:id="@+id/nav_Aztec"
             android:icon="@drawable/icon_barcode"
             android:iconTint="@color/black"
-            android:title="Aztec" />
+            android:title="@string/code_Aztec"
+            tools:ignore="HardcodedText,UnusedAttribute" />
     </group>
 </menu>

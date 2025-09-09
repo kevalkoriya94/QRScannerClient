@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="?attr/bg_main"
-    app:layout_constraintTop_toBottomOf="@+id/clTop">
+    app:layout_constraintTop_toBottomOf="@+id/clTop"
+    tools:ignore="Overdraw">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:layout_margin="16dp"
+        android:orientation="vertical"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
@@ -18,20 +20,21 @@
             android:id="@+id/tvTypeName"
             style="@style/editViewInputStyle"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="0dp"
             android:layout_weight="1"
             android:background="@android:color/transparent"
             android:ellipsize="end"
             android:singleLine="true"
             android:text="EDIT NAME"
             android:textColor="@color/grayDarkColor"
-            android:textSize="14sp" />
+            android:textSize="14sp"
+            tools:ignore="HardcodedText" />
 
         <RelativeLayout
             android:layout_width="match_parent"
+            android:layout_height="wrap_content"
             android:background="@drawable/border"
-            app:layout_constraintTop_toTopOf="parent"
-            android:layout_height="wrap_content">
+            app:layout_constraintTop_toTopOf="parent">
 
             <EditText
                 android:id="@+id/editName"
@@ -43,32 +46,37 @@
                 android:padding="11dp"
                 android:textColor="?attr/title_text"
                 android:textColorHint="?attr/title_text"
-                android:textSize="14sp" />
+                android:textSize="14sp"
+                tools:ignore="Autofill,HardcodedText" />
 
         </RelativeLayout>
 
-<LinearLayout
-    android:layout_width="wrap_content"
-    android:orientation="horizontal"
-    android:layout_gravity="center"
-    android:layout_marginTop="@dimen/margin16"
-    android:layout_height="wrap_content">
-    <TextView
-        android:id="@+id/tvDone"
-        style="@style/ButtonInputStyle"
-        android:layout_width="120dp"
-        android:layout_margin="5dp"
-        android:layout_height="wrap_content"
-        android:text="Done" />
-    <TextView
-        android:id="@+id/tvCancel"
-        style="@style/ButtonInputStyle"
-        android:layout_width="120dp"
-        android:layout_height="wrap_content"
-        android:layout_margin="5dp"
-        android:layout_marginTop="@dimen/margin16"
-        android:text="Cancel" />
-</LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/margin16"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvDone"
+                style="@style/ButtonInputStyle"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="@string/done"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:id="@+id/tvCancel"
+                style="@style/ButtonInputStyle"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:layout_marginTop="@dimen/margin16"
+                android:text="@string/ok"
+                tools:ignore="HardcodedText" />
+        </LinearLayout>
 
 
     </LinearLayout>

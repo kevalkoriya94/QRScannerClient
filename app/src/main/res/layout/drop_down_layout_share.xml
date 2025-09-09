@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:layout_gravity="center_horizontal">
@@ -8,11 +9,11 @@
     <LinearLayout
         android:id="@id/liMain"
         android:layout_width="70dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="5dp"
         android:layout_toStartOf="@+id/card_Main"
-        android:layout_height="wrap_content"
-        android:visibility="invisible"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:visibility="invisible">
 
         <androidx.cardview.widget.CardView
             android:layout_width="70dp"
@@ -26,8 +27,8 @@
             <LinearLayout
                 android:layout_width="70dp"
                 android:layout_height="wrap_content"
-                android:background="@drawable/bg_popup"
                 android:layout_gravity="center"
+                android:background="@drawable/bg_popup"
                 android:gravity="center"
                 android:orientation="vertical"
                 android:padding="8dp">
@@ -40,7 +41,8 @@
                     android:layout_marginBottom="10dp"
                     android:padding="5dp"
                     android:src="@drawable/d_share"
-                    app:tint="?attr/icon"  />
+                    app:tint="?attr/icon"
+                    tools:ignore="ContentDescription" />
 
                 <ImageView
                     android:id="@+id/ivSave"
@@ -49,7 +51,8 @@
                     android:layout_marginBottom="10dp"
                     android:padding="5dp"
                     android:src="@drawable/after_save"
-                    app:tint="?attr/icon" />
+                    app:tint="?attr/icon"
+                    tools:ignore="ContentDescription" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
     </LinearLayout>
@@ -59,9 +62,9 @@
         android:layout_width="70dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="5dp"
-        android:visibility="invisible"
         android:layout_toStartOf="@+id/card_Main"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:visibility="invisible">
 
         <androidx.cardview.widget.CardView
             android:layout_width="70dp"
@@ -88,7 +91,8 @@
                     android:layout_marginBottom="10dp"
                     android:padding="5dp"
                     android:src="@drawable/d_share"
-                    app:tint="?attr/icon" />
+                    app:tint="?attr/icon"
+                    tools:ignore="ContentDescription" />
 
                 <ImageView
                     android:id="@+id/ivCsvSave"
@@ -97,7 +101,8 @@
                     android:layout_marginBottom="10dp"
                     android:padding="5dp"
                     android:src="@drawable/after_save"
-                    app:tint="?attr/icon"  />
+                    app:tint="?attr/icon"
+                    tools:ignore="ContentDescription" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
     </LinearLayout>
@@ -106,8 +111,8 @@
         android:id="@+id/card_Main"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_gravity="start"
         android:layout_alignParentEnd="true"
+        android:layout_gravity="start"
         android:elevation="1dp"
         android:orientation="vertical">
 
@@ -127,7 +132,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/clearhistory"
-                app:tint="?attr/icon"  />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivImportcsv"
@@ -136,7 +142,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/import_csv"
-                app:tint="?attr/icon"  />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivExportTxt"
@@ -145,7 +152,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/export_txt"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivExportCsv"
@@ -154,7 +162,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/export_csv"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 </RelativeLayout>

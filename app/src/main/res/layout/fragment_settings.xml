@@ -60,15 +60,16 @@
                             android:layout_height="wrap_content"
                             android:text="Color scheme"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
                         <androidx.recyclerview.widget.RecyclerView
                             android:id="@+id/rvColorScheme"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
                             android:layout_marginTop="5dp"
-                            android:orientation="horizontal"
                             android:nestedScrollingEnabled="false"
+                            android:orientation="horizontal"
                             app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
                             tools:listitem="@layout/item_color_scheme" />
 
@@ -85,16 +86,18 @@
                             android:layout_height="wrap_content"
                             android:layout_centerVertical="true"
                             android:orientation="vertical"
-                            android:padding="5dp">
+                            android:padding="5dp"
+                            tools:ignore="UselessParent">
 
                             <TextView
                                 android:id="@+id/txtTheme"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Theme"
+                                android:text="@string/settings_Theme"
                                 android:textColor="@color/black"
                                 android:textSize="18sp"
-                                android:visibility="gone" />
+                                android:visibility="gone"
+                                tools:ignore="HardcodedText" />
 
                         </LinearLayout>
 
@@ -123,9 +126,10 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Theme"
+                            android:text="@string/settings_Theme"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
                         <TextView
                             android:id="@+id/tvTheme"
@@ -153,12 +157,12 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_beep"
-                        android:layout_toLeftOf="@+id/check_beep"
                         android:orientation="vertical"
                         android:padding="5dp"
-                        android:text="Beep"
+                        android:text="@string/settings_Beep"
                         android:textColor="@{textColor}"
-                        android:textSize="18sp" />
+                        android:textSize="18sp"
+                        tools:ignore="HardcodedText" />
 
                     <CheckBox
                         android:id="@+id/check_beep"
@@ -184,16 +188,16 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_vibrate"
-                        android:layout_toLeftOf="@+id/check_vibrate"
                         android:orientation="vertical"
                         android:padding="5dp">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Vibrate"
+                            android:text="@string/settings_Vibrate"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
                     </LinearLayout>
 
                     <CheckBox
@@ -221,16 +225,16 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_copy"
-                        android:layout_toLeftOf="@+id/check_copy"
                         android:orientation="vertical"
                         android:padding="5dp">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Copy to clipboard"
+                            android:text="@string/fromClipboard"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
                     </LinearLayout>
 
                     <CheckBox
@@ -258,23 +262,24 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_batch"
-                        android:layout_toLeftOf="@+id/check_batch"
                         android:orientation="vertical"
                         android:padding="5dp">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Batch scan mode"
+                            android:text="@string/settings_batch_scan_mode"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Add option for batch scan to scan screen"
+                            android:text="@string/settings_batch_scan_mode_sub"
                             android:textColor="@{textColor2}"
-                            android:textSize="13sp" />
+                            android:textSize="13sp"
+                            tools:ignore="HardcodedText" />
                     </LinearLayout>
 
                     <CheckBox
@@ -302,16 +307,16 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_uauto_focus"
-                        android:layout_toLeftOf="@+id/check_uauto_focus"
                         android:orientation="vertical"
                         android:padding="5dp">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Use auto focus"
+                            android:text="@string/settings_use_auto_focus"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
                     </LinearLayout>
 
                     <CheckBox
@@ -339,23 +344,24 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_touch_focus"
-                        android:layout_toLeftOf="@+id/check_touch_focus"
                         android:orientation="vertical"
                         android:padding="5dp">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Touch focus"
+                            android:text="@string/settings_touch_focus"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Available only with auto focus option turned on."
+                            android:text="@string/settings_touch_focus_sub"
                             android:textColor="@{textColor2}"
-                            android:textSize="13sp" />
+                            android:textSize="13sp"
+                            tools:ignore="HardcodedText" />
                     </LinearLayout>
 
                     <CheckBox
@@ -383,7 +389,6 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_keep_duplicates"
-                        android:layout_toLeftOf="@+id/check_keep_duplicates"
                         android:orientation="vertical"
                         android:padding="5dp">
 
@@ -392,7 +397,8 @@
                             android:layout_height="wrap_content"
                             android:text="Keep duplicates"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
 
                     </LinearLayout>
@@ -423,7 +429,6 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_add_history"
-                        android:layout_toLeftOf="@+id/check_add_history"
                         android:orientation="vertical"
                         android:padding="5dp">
 
@@ -432,7 +437,8 @@
                             android:layout_height="wrap_content"
                             android:text="Add scans to history"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
 
                     </LinearLayout>
@@ -462,23 +468,24 @@
                         android:layout_height="wrap_content"
                         android:layout_centerVertical="true"
                         android:layout_toStartOf="@+id/check_auto"
-                        android:layout_toLeftOf="@+id/check_auto"
                         android:orientation="vertical"
                         android:padding="5dp">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Automatically open URLS"
+                            android:text="@string/settings_auto_open_urls"
                             android:textColor="@{textColor}"
-                            android:textSize="18sp" />
+                            android:textSize="18sp"
+                            tools:ignore="HardcodedText" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Automatically open website after scanning QR with URL"
+                            android:text="@string/settings_auto_open_urls_sub"
                             android:textColor="@{textColor2}"
-                            android:textSize="13sp" />
+                            android:textSize="13sp"
+                            tools:ignore="HardcodedText" />
 
                     </LinearLayout>
 
@@ -506,17 +513,19 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Camera"
+                        android:text="@string/settings_camera"
                         android:textColor="@{textColor}"
-                        android:textSize="18sp" />
+                        android:textSize="18sp"
+                        tools:ignore="HardcodedText" />
 
                     <TextView
                         android:id="@+id/txt_sub_camera"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Camera 1 -recommended"
+                        android:text="@string/settings_camera_sub1"
                         android:textColor="@{textColor2}"
-                        android:textSize="13sp" />
+                        android:textSize="13sp"
+                        tools:ignore="HardcodedText" />
 
                 </LinearLayout>
 

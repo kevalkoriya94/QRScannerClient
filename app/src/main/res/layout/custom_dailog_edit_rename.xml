@@ -3,9 +3,10 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:background="?attr/bg_main"
     android:layout_height="wrap_content"
-    android:padding="25dp">
+    android:background="?attr/bg_main"
+    android:padding="25dp"
+    tools:ignore="Overdraw">
 
     <RelativeLayout
         android:id="@+id/const_name"
@@ -21,10 +22,11 @@
             android:layout_height="wrap_content"
             android:background="@android:color/transparent"
             android:hint="My QR"
-            android:textColor="?attr/title_text"
             android:padding="15dp"
             android:singleLine="true"
-            app:layout_constraintTop_toTopOf="parent" />
+            android:textColor="?attr/title_text"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="Autofill,HardcodedText,TextFields" />
 
     </RelativeLayout>
 
@@ -42,17 +44,19 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:paddingEnd="20dp"
-            android:text="CANCEL"
+            android:text="@string/cancel"
             android:textColor="@color/blue"
-            android:textSize="18sp" />
+            android:textSize="18sp"
+            tools:ignore="HardcodedText,RtlSymmetry" />
 
         <TextView
             android:id="@+id/dialog_pos_btn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="OK"
+            android:text="@string/ok"
             android:textColor="@color/blue"
-            android:textSize="18sp" />
+            android:textSize="18sp"
+            tools:ignore="HardcodedText" />
 
 
     </LinearLayout>

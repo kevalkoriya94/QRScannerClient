@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="?attr/bg_main"
@@ -9,7 +10,8 @@
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="6dp">
+        android:layout_marginEnd="6dp"
+        tools:ignore="UselessParent">
 
         <TextView
             android:id="@+id/parent_item_title"
@@ -19,7 +21,8 @@
             android:padding="12sp"
             android:textColor="@color/gray"
             android:textSize="18sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"
+            tools:ignore="RelativeOverlap" />
 
         <ImageView
             android:id="@+id/img_more"
@@ -30,6 +33,7 @@
             android:paddingLeft="4dp"
             android:paddingRight="4dp"
             android:src="@drawable/more_vert"
-            app:tint="@color/gray" />
+            app:tint="@color/gray"
+            tools:ignore="ContentDescription" />
     </RelativeLayout>
 </LinearLayout>

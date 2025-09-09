@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/linearLayoutDrawer"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -21,17 +22,19 @@
             android:layout_height="25dp"
             android:layout_gravity="center"
             android:scaleType="centerInside"
-            android:src="@android:drawable/btn_star_big_on" />
+            android:src="@android:drawable/btn_star_big_on"
+            tools:ignore="ContentDescription" />
 
         <TextView
             android:id="@+id/navigation_title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:layout_marginLeft="8dp"
+            android:layout_marginStart="8dp"
             android:gravity="center_vertical"
             android:text="Navigation Drawer"
-            android:textSize="14sp" />
+            android:textSize="14sp"
+            tools:ignore="HardcodedText" />
 
     </LinearLayout>
 

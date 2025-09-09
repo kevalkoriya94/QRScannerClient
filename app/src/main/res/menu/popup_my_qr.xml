@@ -1,48 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
     <item
         android:id="@+id/item_delete"
         android:icon="@drawable/ic_delete"
         android:title="Delete"
-        app:showAsAction="always" />
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
     <item
-        android:id="@+id/menuItem_upload"
         android:icon="@drawable/export_txt"
         android:iconTint="@color/black"
         android:title="Txt"
-        app:showAsAction="always">
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText,UnusedAttribute">
         <menu>
             <item
                 android:id="@+id/item_share"
                 android:icon="@drawable/d_share"
-                android:title="Share" />
+                android:title="Share"
+                tools:ignore="HardcodedText" />
             <item
                 android:id="@+id/item_save"
                 android:icon="@drawable/after_save"
-                android:title="Save" />
+                android:title="Save"
+                tools:ignore="HardcodedText" />
         </menu>
     </item>
     <item
-        android:id="@+id/menuItem_bookmark"
         android:icon="@drawable/export_csv"
         android:iconTint="@color/black"
         android:title="Csv"
-        app:showAsAction="always">
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText,UnusedAttribute">
         <menu>
             <item
                 android:id="@+id/menu_share"
                 android:icon="@drawable/d_share"
-                android:title="Share" />
+                android:title="Share"
+                tools:ignore="HardcodedText" />
             <item
                 android:id="@+id/menu_save"
                 android:icon="@drawable/after_save"
-                android:title="Save" />
+                android:title="Save"
+                tools:ignore="HardcodedText" />
         </menu>
     </item>
     <item
         android:id="@+id/item_edit"
         android:icon="@drawable/ic_edit"
         android:title="Edit"
-        app:showAsAction="always" />
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
 </menu>

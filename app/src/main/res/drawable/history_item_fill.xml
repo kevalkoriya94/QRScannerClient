@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <solid android:color="@color/his_element_bg"/>
-    <corners android:radius="@dimen/history_bg_item_radius"/>
+    <solid android:color="@color/his_element_bg" />
+    <corners android:radius="@dimen/history_bg_item_radius" />
 </shape>

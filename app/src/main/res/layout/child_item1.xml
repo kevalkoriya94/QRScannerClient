@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/li_main"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -9,8 +10,8 @@
     android:layout_marginRight="5dp"
     android:background="?attr/bg_item"
     android:clickable="true"
-    android:orientation="vertical"
-    android:focusable="true">
+    android:focusable="true"
+    android:orientation="vertical">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -30,11 +31,12 @@
             android:adjustViewBounds="true"
             android:background="@android:color/transparent"
             android:focusable="false"
-            android:paddingStart="5dp"
             android:focusableInTouchMode="false"
+            android:paddingStart="5dp"
             android:scaleType="fitCenter"
             android:src="@drawable/icon_isbn"
-            app:tint="?attr/title_text" />
+            app:tint="?attr/title_text"
+            tools:ignore="ContentDescription,RtlSymmetry" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -94,12 +96,15 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:layout_gravity="center"
+            android:visibility="invisible"
             android:background="@android:color/transparent"
-            android:clickable="false"
             android:paddingLeft="4dp"
             android:paddingRight="4dp"
+            android:clickable="false"
+            android:enabled="false"
             android:src="@drawable/selector_fav"
-            app:tint="?attr/gray_icon" />
+            app:tint="?attr/gray_icon"
+            tools:ignore="ContentDescription" />
 
         <ImageView
             android:id="@+id/context_menu"
@@ -108,12 +113,13 @@
             android:layout_gravity="center"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:clickable="true"
+            android:focusable="true"
             android:paddingVertical="15dp"
             android:paddingLeft="4dp"
             android:paddingRight="4dp"
             android:src="@drawable/more_vert"
             app:tint="?attr/gray_icon"
-            android:focusable="true" />
+            tools:ignore="ContentDescription" />
 
         <ImageView
             android:id="@+id/check_mark"
@@ -121,18 +127,19 @@
             android:layout_height="match_parent"
             android:layout_gravity="center"
             android:clickable="true"
+            android:focusable="true"
             android:paddingLeft="4dp"
             android:paddingRight="4dp"
-            app:tint="@color/gray12"
             android:src="@drawable/done"
             android:visibility="gone"
-            android:focusable="true" />
+            app:tint="@color/gray12"
+            tools:ignore="ContentDescription" />
     </LinearLayout>
 
     <View
         android:id="@+id/divider"
         android:layout_width="match_parent"
         android:layout_height="0.4dp"
-        android:visibility="gone"
-        android:background="@color/gray12" />
+        android:background="@color/gray12"
+        android:visibility="gone" />
 </LinearLayout>

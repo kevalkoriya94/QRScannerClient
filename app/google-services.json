@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:829482050507:android:9f684f822ef26eb07b0c4e",
         "android_client_info": {
-          "package_name": "com.rvsolution.qrcodegenerator"
+          "package_name": "com.longvison.qr.barcode.scanner"
         }
       },
       "oauth_client": [],

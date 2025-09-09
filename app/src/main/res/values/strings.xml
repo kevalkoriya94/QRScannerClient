@@ -1,60 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">QR &amp; Doc Scanner</string>
+<resources>
+    <string name="app_name">QR Scanner</string>
 
-    <!--Shortcuts-->
 
-    <!--Intent filters-->
+    <!--TEST IDs-->
+<!--    <string name="bannerId">ca-app-pub-3940256099942544/6300978111</string>         -->
+<!--    <string name="interstitialId">ca-app-pub-3940256099942544/1033173712</string>   -->
 
-    <!--Error dialog-->
+    <!--REAL IDs-->
+    <string name="bannerId">ca-app-pub-7035835357653799/3242350823</string>
+    <string name="interstitialId">ca-app-pub-7035835357653799/3980717424</string>
 
-    <!--Delete dialog-->
 
-    <!--Confirm barcode dialog-->
+    <string name="rate_title">Enjoying</string>
+    <string name="app_detail">an awesome ringtone app</string>
+    <string name="rate_msg">Would you mind taking a moment to rate an app on the PlayStore?\n\nThat\'d be very encouraging for us.</string>
+    <string name="rate_later">Later</string>
+    <string name="rate_ok">Rate Now</string>
 
-    <!--Edit barcode name dialog-->
+    <string name="net_msg">Network seems to have problems, please make sure there is internet connection</string>
+    <string name="ok">OK</string>
 
-    <!--Bottom tabs activity-->
+    <string name="share_text">Checkout great ringtone app called</string>
+    <string name="share_link_typeA">https://play.google.com/store/apps/details?id=</string>
+    <string name="share_link_typeB">market://details?id=</string>
 
-    <!--Scan barcode from camera fragment-->
 
-    <!--Scan barcode from file activity-->
-
-    <!--Create barcode fragment-->
-
-    <!--Create QR code list activity-->
-
-    <!--Create barcode list activity-->
-
-    <!--Create barcode activity-->
-
-    <!--Base create barcode fragment -->
-
-    <!--Create QR code URL fragment-->
-
-    <!--Create QR code bookmark fragment-->
-
-    <!--Create QR code Wi-fi fragment-->
-
-    <!--Create QR code email fragment-->
-
-    <!--Create QR code SMS fragment-->
-
-    <!--Create QR code MMS fragment-->
-
-    <!--Create QR code cryptocurrency fragment-->
-
-    <!--Create QR code location fragment-->
-
-    <!--Create QR code OTP fragment-->
-
-    <!--Create QR code event-->
-
-    <!--Create QR code contact-->
-
-    <!--Create barcode-->
-
-    <!--Barcode history fragment-->
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
 
     <!--Export history activity-->
     <string name="add_event">Add Event</string>
@@ -62,50 +35,149 @@
     <string name="search">Search</string>
     <string name="search_buy">Search And Buy</string>
     <string name="copy">Copy</string>
-    <string name="copy_toast">Content has been copied</string>
+    <string name="copy_toast">Copied</string>
     <string name="send_email">Send Email</string>
     <string name="call">Call</string>
     <string name="send_sms">Send SMS</string>
-    <string name="connect_network">Connet to network</string>
+
+    <string name="connect_network">Connect to network</string>
     <string name="open_link">Open Link</string>
-    <string name="title_home">Home</string>
-    <string name="title_dashboard">Dashboard</string>
+
+
     <string name="title_notifications">Notifications</string>
     <string name="update_edit">Update</string>
-    <string name="emptyTextField">Please fill the textfield.</string>
-    <string name="emptyEnterText">Please enter text.</string>
-    <string name="emptyEnterTextEmail">Please enter email.</string>
-    <!--Settings fragment-->
+    <string name="emptyTextField">Fill in the details.</string>
+    <string name="emptyEnterText">Enter text.</string>
+    <string name="emptyEnterTextEmail">Enter email.</string>
 
-    <!--Choose theme activity-->
 
-    <!--Choose camera activity-->
-
-    <!--Select supported formats activity-->
-
-    <!--Choose search engine activity-->
-
-    <!--All permissions activity-->
-
-    <!--Barcode activity-->
-
-    <!--Barcode image activity-->
-
-    <!--OTP barcode activity-->
-
-    <!--Save barcode as text activity-->
-
-    <!--Save barcode as image activity-->
-
-    <!--Barcode schemas-->
-
-    <!--Barcode formats-->
     <!-- Strings used for fragments for navigation -->
-    <integer name="viewfinder_border_width">4</integer>
-    <integer name="viewfinder_border_length">60</integer>
-    <string name="_setiings">Setting</string>
+    <string name="settings">Settings</string>
     <string name="system_default">System default</string>
     <string name="light">Light</string>
     <string name="dark">Dark</string>
+
+
+    <!--Settings fragment-->
+    <string name="settings_Theme">Theme</string>
+    <string name="settings_Beep">Beep</string>
+    <string name="settings_Vibrate">Vibrate</string>
+    <string name="settings_batch_scan_mode">Batch scan</string>
+    <string name="settings_batch_scan_mode_sub">Batch scan mode</string>
+
+    <string name="settings_use_auto_focus">Auto focus</string>
+    <string name="settings_touch_focus">Touch focus</string>
+    <string name="settings_touch_focus_sub">Needs auto focus</string>
+
+    <string name="settings_auto_open_urls">Auto-open URLs</string>
+    <string name="settings_auto_open_urls_sub">Open sites after scan</string>
+    <string name="settings_camera">Camera</string>
+    <string name="settings_camera_sub1">Back (Recommended)</string>
+    <string name="settings_camera_sub2">Front</string>
+
+
+    <!--Others -->
+    <string name="deleted">Deleted</string>
+    <string name="special_characters_notallowed">Special character not allowed</string>
+    <string name="saved">"Successfully saved!</string>
+    <string name="enter_title">Please enter title</string>
+    <string name="saved_gallery">"Saved in gallery!"</string>
+    <string name="delete_question_single">Confirm delete?</string>
+    <string name="delete_selected_items">Delete items?</string>
+    <string name="delete_all_scans">Delete all scans?</string>
+    <string name="fav_delete_question_single">Remove from favorites?</string>
+    <string name="fav_delete_question_all">Remove all favorites?</string>
+    <string name="no_detail_found">No details found.</string>
+    <string name="clear_all_history">Clear all history?</string>
+    <string name="no_data_criteria">No data matches criteria.</string>
+    <string name="no_email_found">Email not found.</string>
+
+
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="rename">Rename</string>
+    <string name="Add_Note">Add Note</string>
+
+
+    <string name="code_0">CODE-0</string>
+    <string name="code_Aztec">AZTEC</string>
+    <string name="code_DATAMATRIX">DATAMATRIX</string>
+    <string name="code_PDF417">PDF417</string>
+    <string name="code_CODE93">CODE93</string>
+    <string name="code_CODE39">CODE39</string>
+    <string name="code_CODE128">CODE128</string>
+    <string name="code_EAN13">EAN13</string>
+    <string name="code_EAN8">EAN8</string>
+    <string name="code_ITF14">ITF14</string>
+    <string name="code_UPCA">UPCA</string>
+    <string name="code_UPCE">UPCE</string>
+    <string name="code_CODABAR">CODABAR</string>
+
+    <string name="text">Text</string>
+    <string name="website">Website</string>
+    <string name="event">Event</string>
+    <string name="Contact">Contact</string>
+    <string name="Email">Email</string>
+    <string name="Phone">Phone</string>
+    <string name="SMS">SMS</string>
+    <string name="wifi">Wifi</string>
+    <string name="URL">URL</string>
+    <string name="Location">Location</string>
+    <string name="ISBN">ISBN</string>
+    <string name="WPA">WPA/WPA2</string>
+    <string name="WEP">WEP</string>
+    <string name="Product">Product</string>
+    <string name="Company">Company</string>
+
+
+
+
+    <string name="create">Create</string>
+    <string name="create_qr">Create QR</string>
+    <string name="done">Done</string>
+    <string name="connect">Connect</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="empty">Empty</string>
+    <string name="open">Open</string>
+    <string name="open_caps">OPEN</string>
+    <string name="history">History</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_name">Edit name</string>
+
+
+
+    <string name="menu1">Scan</string>
+    <string name="menu2">Scan via Image</string>
+    <string name="menu3">Favorite</string>
+    <string name="menu4">History</string>
+    <string name="menu5">My QR</string>
+    <string name="menu6">Create QR</string>
+    <string name="menu7">Settings</string>
+    <string name="menu8">Tell a friend</string>
+
+
+    <string name="my_qr_share_title">Share contact via QR</string>
+    <string name="my_qr_share_desc">Enter data to share. Your contact QR will be displayed next time.</string>
+
+    <string name="name">Name</string>
+    <string name="organization">Organization</string>
+    <string name="address">Address</string>
+    <string name="number">Number</string>
+    <string name="email">Email</string>
+    <string name="notes">Notes</string>
+    <string name="driver_license">Driver License</string>
+    <string name="unavailable">unavailable</string>
+    <string name="subject">Subject</string>
+    <string name="email_body">Email body</string>
+
+
+
+    <string name="fromClipboard">Clipboard content</string>
+
+
+    <!-- Strings used for fragments for navigation -->
+    <integer name="viewfinder_border_width">4</integer>
+    <integer name="viewfinder_border_length">60</integer>
 
 </resources>

@@ -23,7 +23,7 @@
 
         <attr name="mode">
             <enum name="normal" value="0" />
-            <enum name="same_level"   value="1" />
+            <enum name="same_level" value="1" />
         </attr>
 
         <attr name="flingVelocity" format="integer" />
@@ -59,10 +59,10 @@
         <attr name="hint" />
     </declare-styleable>
 
-    <attr name="bg_main" format="reference"/>
-    <attr name="bg_item" format="reference"/>
-    <attr name="title_text" format="reference"/>
-    <attr name="gray_icon" format="reference"/>
+    <attr name="bg_main" format="reference" />
+    <attr name="bg_item" format="reference" />
+    <attr name="title_text" format="reference" />
+    <attr name="gray_icon" format="reference" />
     <attr name="bg_gray_type" format="reference" />
     <attr name="bg_popup" format="reference" />
     <attr name="bg_check1" format="reference" />

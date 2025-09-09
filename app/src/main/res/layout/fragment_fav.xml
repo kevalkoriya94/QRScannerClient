@@ -24,20 +24,21 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_centerInParent="true"
-            android:text="Favourite"
+            android:text="@string/menu3"
             android:textAppearance="?attr/textAppearanceLabelMedium"
             android:textColor="@color/whitebg"
             android:textSize="18sp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent" />
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="HardcodedText" />
 
         <ImageButton
             android:id="@+id/ivSortFav"
             android:layout_width="24dp"
             android:layout_height="24dp"
-            android:layout_marginRight="@dimen/marginInnerItem"
+            android:layout_marginEnd="@dimen/marginInnerItem"
             android:adjustViewBounds="true"
             android:background="@android:color/transparent"
             android:scaleType="fitCenter"
@@ -46,13 +47,14 @@
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintRight_toLeftOf="@+id/ivmore"
             app:layout_constraintTop_toTopOf="parent"
-            app:tint="@color/whitebg" />
+            app:tint="@color/whitebg"
+            tools:ignore="ContentDescription" />
 
         <ImageButton
             android:id="@+id/ivmore"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginRight="@dimen/marginInnerItem"
+            android:layout_marginEnd="@dimen/marginInnerItem"
             android:adjustViewBounds="true"
             android:background="@android:color/transparent"
             android:padding="@dimen/padding8"
@@ -61,23 +63,23 @@
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:tint="@color/whitebg" />
+            app:tint="@color/whitebg"
+            tools:ignore="ContentDescription" />
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <androidx.drawerlayout.widget.DrawerLayout
-        android:id="@+id/drawe_fav"
+        android:id="@+id/draweFav"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_below="@+id/cons_top_fav">
 
         <androidx.constraintlayout.widget.ConstraintLayout
-            android:id="@+id/const_main"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="5dp">
 
             <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/recycle_favourite"
+                android:id="@+id/recycleFavourite"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_margin="2dp"
@@ -86,7 +88,7 @@
                 app:layout_constraintTop_toTopOf="parent" />
 
             <LinearLayout
-                android:id="@+id/li_main_go"
+                android:id="@+id/liMainGo"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="5dp"
@@ -103,15 +105,13 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="10dp"
-                    android:layout_marginLeft="10dp"
                     android:layout_marginTop="9dp"
                     android:layout_marginEnd="6dp"
-                    android:layout_marginRight="6dp"
                     android:layout_marginBottom="8dp"
+                    android:baselineAligned="false"
                     android:orientation="horizontal">
 
                     <LinearLayout
-                        android:id="@+id/clLayout"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
@@ -119,7 +119,8 @@
                         android:focusable="false"
                         android:focusableInTouchMode="false"
                         android:orientation="vertical"
-                        android:padding="5dp">
+                        android:padding="5dp"
+                        tools:ignore="UselessParent">
 
                         <TextView
                             android:id="@+id/tvTypeName"
@@ -130,10 +131,11 @@
                             android:focusableInTouchMode="false"
                             android:fontFamily="sans-serif-light"
                             android:singleLine="true"
-                            android:text="Empty"
+                            android:text="@string/empty"
                             android:textColor="?attr/title_text"
                             android:textSize="@dimen/form_text_title"
-                            android:textStyle="bold" />
+                            android:textStyle="bold"
+                            tools:ignore="HardcodedText" />
 
                         <TextView
                             android:id="@+id/tvDate"
@@ -147,7 +149,8 @@
                             android:maxLines="3"
                             android:text="No favorites yet"
                             android:textColor="?attr/gray_icon"
-                            android:textSize="@dimen/form_text_subtitle" />
+                            android:textSize="@dimen/form_text_subtitle"
+                            tools:ignore="HardcodedText" />
                     </LinearLayout>
                 </LinearLayout>
 

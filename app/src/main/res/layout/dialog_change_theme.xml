@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="?attr/bg_main"
     android:padding="15dp"
-    app:layout_constraintTop_toBottomOf="@+id/clTop">
+    app:layout_constraintTop_toBottomOf="@+id/clTop"
+    tools:ignore="Overdraw">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        tools:ignore="UselessParent">
 
         <RadioGroup
             android:id="@+id/radioGroup"
@@ -26,8 +29,9 @@
                 android:layout_marginTop="10dp"
                 android:layout_weight="1"
                 android:buttonTint="@color/button_check"
+                android:text="@string/light"
                 android:textColor="?attr/title_text"
-                android:text="@string/light" />
+                tools:ignore="RtlHardcoded" />
 
             <RadioButton
                 android:id="@+id/rb_dark"
@@ -37,8 +41,8 @@
                 android:layout_marginTop="10dp"
                 android:layout_weight="1"
                 android:buttonTint="@color/button_check"
-                android:textColor="?attr/title_text"
-                android:text="@string/dark" />
+                android:text="@string/dark"
+                android:textColor="?attr/title_text" />
 
             <RadioButton
                 android:id="@+id/rb_sy_default"
@@ -47,10 +51,10 @@
                 android:layout_gravity="center"
                 android:layout_marginTop="10dp"
                 android:layout_weight="1"
-                android:checked="true"
                 android:buttonTint="@color/button_check"
-                android:textColor="?attr/title_text"
-                android:text="@string/system_default" />
+                android:checked="true"
+                android:text="@string/system_default"
+                android:textColor="?attr/title_text" />
 
         </RadioGroup>
 
@@ -61,8 +65,9 @@
             android:layout_gravity="right"
             android:layout_marginTop="@dimen/margin16"
             android:padding="5dp"
+            android:text="@string/cancel"
             android:textColor="@color/blue"
-            android:text="CANCEL" />
+            tools:ignore="HardcodedText,RtlHardcoded" />
 
     </LinearLayout>
 

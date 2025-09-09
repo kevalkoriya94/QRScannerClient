@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content">
 
@@ -30,7 +31,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/clearhistory"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivExportTxt"
@@ -39,7 +41,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/export_txt"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivExportCsv"
@@ -48,7 +51,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/export_csv"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivshare"
@@ -57,7 +61,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/d_share"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivRename"
@@ -66,7 +71,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/rename"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivUnfav"
@@ -75,7 +81,8 @@
                 android:layout_marginBottom="10dp"
                 android:padding="5dp"
                 android:src="@drawable/d_favorites_add"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
             <ImageView
                 android:id="@+id/ivEdit"
@@ -85,7 +92,8 @@
                 android:padding="5dp"
                 android:src="@drawable/d_create"
                 android:visibility="gone"
-                app:tint="?attr/icon" />
+                app:tint="?attr/icon"
+                tools:ignore="ContentDescription" />
 
         </LinearLayout>
     </androidx.cardview.widget.CardView>

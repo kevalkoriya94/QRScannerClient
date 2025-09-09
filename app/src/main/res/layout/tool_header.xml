@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/clHeader"
     android:layout_width="match_parent"
     android:layout_height="?actionBarSize"
     android:background="@color/blue"
     android:clickable="true"
     android:focusable="true"
-    android:focusableInTouchMode="true">
+    android:focusableInTouchMode="true"
+    tools:ignore="Overdraw">
 
     <ImageView
-        android:id="@+id/img_back"
+        android:id="@+id/imgBack"
         android:layout_width="50dp"
         android:layout_height="50dp"
         android:layout_centerVertical="true"
@@ -20,7 +22,7 @@
         app:tint="@color/whitebg" />
 
     <TextView
-        android:id="@+id/txt_heder"
+        android:id="@+id/txtHeder"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_centerInParent="true"
@@ -37,10 +39,11 @@
         android:padding="10dp"
         android:src="@drawable/done"
         android:visibility="gone"
-        app:tint="@color/whitebg" />
+        app:tint="@color/whitebg"
+        tools:ignore="ContentDescription" />
 
     <ImageView
-        android:id="@+id/img_contact"
+        android:id="@+id/imgContact"
         android:layout_width="50dp"
         android:layout_height="50dp"
         android:layout_centerVertical="true"
@@ -49,7 +52,8 @@
         android:src="@drawable/contact"
         android:visibility="gone"
         app:layout_constraintDimensionRatio="1:1"
-        app:tint="@color/whitebg" />
+        app:tint="@color/whitebg"
+        tools:ignore="ContentDescription" />
 
     <ImageButton
         android:id="@+id/ivSortHistory"
@@ -57,12 +61,13 @@
         android:layout_height="50dp"
         android:layout_alignParentEnd="true"
         android:layout_centerVertical="true"
-        android:layout_marginRight="@dimen/marginInnerItem"
+        android:layout_marginEnd="@dimen/marginInnerItem"
         android:adjustViewBounds="true"
         android:background="@android:color/transparent"
         android:padding="@dimen/padding12"
         android:scaleType="fitCenter"
         android:src="@drawable/filter_list"
         android:visibility="gone"
-        app:tint="@color/whitebg" />
+        app:tint="@color/whitebg"
+        tools:ignore="ContentDescription" />
 </RelativeLayout>
